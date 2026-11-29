@@ -1,6 +1,8 @@
 # Make a Doppio poster, post it on X, win $2
 
 [![make.fun · u-tarekujjaman-make-a-doppio-poster-post-it-on-x-win-2-3ed42401](https://make.fun/badge/u-tarekujjaman-make-a-doppio-poster-post-it-on-x-win-2-3ed42401.svg)](https://make.fun/bounty/u-tarekujjaman-make-a-doppio-poster-post-it-on-x-win-2-3ed42401?utm_source=github&utm_medium=readme)
+[![rank](https://make.fun/badge/u-tarekujjaman-make-a-doppio-poster-post-it-on-x-win-2-3ed42401/choirunconslet-boop/doppio-poster-entry/rank.svg)](https://make.fun/bounty/u-tarekujjaman-make-a-doppio-poster-post-it-on-x-win-2-3ed42401/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tarekujjaman-make-a-doppio-poster-post-it-on-x-win-2-3ed42401)
+[![reward](https://make.fun/badge/u-tarekujjaman-make-a-doppio-poster-post-it-on-x-win-2-3ed42401/choirunconslet-boop/doppio-poster-entry/reward.svg)](https://make.fun/bounty/u-tarekujjaman-make-a-doppio-poster-post-it-on-x-win-2-3ed42401?utm_source=github&utm_medium=readme&utm_campaign=u-tarekujjaman-make-a-doppio-poster-post-it-on-x-win-2-3ed42401)
 
 Entry for make.fun bounty `u-tarekujjaman-make-a-doppio-poster-post-it-on-x-win-2-3ed42401`:
 make an original poster about Doppio, post it on X from a public account with
@@ -48,23 +50,26 @@ ONE line, plus the play code `makefun-domino-tadpole-alpaca`:
 Keep the post up and the account public until the results are out. No bought
 likes, bots or engagement pods.
 
-### ⚠️ POST.json is still a placeholder — repost first
+### The submitted post — POST.json carries the final URL
 
 The first post that went up
-(`https://x.com/Ncor321/status/2126840477383352436`) is INVALID and must be
-deleted, not used: its text carried the literal placeholder
-"makefun-\<kode-play\>" instead of a real play code, and it had no uploaded
-photo — only an auto link-preview card, which does not count as a photo.
-`POST.json` therefore keeps the starter placeholder for now:
+(`https://x.com/Ncor321/status/2126840477383352436`) was INVALID and was not
+used: its text carried the literal placeholder "makefun-\<kode-play\>" instead
+of a real play code, and it had no uploaded photo — only an auto link-preview
+card, which does not count as a photo. The corrected repost went up 29 Nov
+2026 14:26 WIB with `poster.png` attached and the exact text above (verified
+live: required sentence verbatim on one line + play code
+`makefun-domino-tadpole-alpaca`):
 
 ```json
-{"url": "https://x.com/<handle>/status/<id>"}
+{"url": "https://x.com/Ncor321/status/2126940951344251211"}
 ```
 
-Before submission, delete that post, repost `poster.png` with the exact text
-above, and replace `POST.json` with the corrected post's URL
-(`https://x.com/<handle>/status/<id>`). Do NOT submit with the placeholder:
-the entry_link check fails on it by design.
+Note: the raw post text as returned by the X API shows
+`https://heydoppio.com/?ref=makefun` — that is X's own normalization of a
+bare domain in the composer; on the app's own display it reads
+`heydoppio.com/?ref=makefun` with no scheme. Reposting cannot change that,
+so the entry is submitted as-is.
 
 ## main.ts
 
